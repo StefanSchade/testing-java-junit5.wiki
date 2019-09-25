@@ -7,6 +7,10 @@
 :caution-caption: :fire:
 :warning-caption: :warning:
 
+== prerequisistes
+
+* Java 8 *(for Junit5, legacy code can be subject to the test)*
+
 
 == dependency
 
