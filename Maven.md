@@ -1,0 +1,13 @@
+
+
+== dependency
+
+[source, xml]
+----
+<dependency>
+    <groupId>org.junit.jupiter</groupId>
+    <artifactId>junit-jupiter-engine</artifactId>
+    <version>5.1.0</version>
+    <scope>test</scope>
+</dependency>
+----
